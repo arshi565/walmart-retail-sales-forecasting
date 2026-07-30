@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    @page {
+        size: A4;
+        margin: 15mm 15mm;
+        background-color: #fcfcfc;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #2c3e50;
+        line-height: 1.5;
+        margin: 0;
+        padding: 0;
+        font-size: 9.5pt;
+    }
+    .header-banner {
+        background: #1b365d;
+        color: #ffffff;
+        margin: -15mm -15mm 15mm -15mm;
+        padding: 25px 15mm;
+    }
+    h1 {
+        margin: 0 0 4px 0;
+        font-size: 18pt;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+    .subtitle {
+        font-size: 10pt;
+        color: #8da4c4;
+        margin: 0;
+        font-weight: 400;
+    }
+    .meta-box {
+        background: #f1f5f9;
+        border-left: 4px solid #1b365d;
+        padding: 8px 12px;
+        margin-bottom: 12px;
+        font-size: 9pt;
+    }
+    h2 {
+        color: #1b365d;
+        font-size: 11.5pt;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 3px;
+        margin-top: 15px;
+        margin-bottom: 6px;
+        page-break-after: avoid;
+    }
+    p {
+        margin: 0 0 6px 0;
+        text-align: justify;
+    }
+    ul {
+        margin: 0 0 10px 0;
+        padding-left: 16px;
+    }
+    li {
+        margin-bottom: 3px;
+    }
+    .chart-container {
+        text-align: center;
+        margin: 10px 0;
+    }
+    .chart-img {
+        width: 45%;
+        max-height: 150px;
+        object-fit: contain;
+        display: inline-block;
+        margin: 0 2%;
+    }
+    .footer {
+        margin-top: 15px;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 6px;
+        font-size: 7.5pt;
+        color: #64748b;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<div class="header-banner">
+    <h1>Advanced Retail Sales Forecasting & Predictive Store Tiering</h1>
+    <div class="subtitle">Executive Business Analyst Portfolio Report &bull; Prepared by Arshi Verma</div>
+</div>
+
+<div class="meta-box">
+    <strong>Analyst Profile:</strong> Arshi Verma | Aspiring Business Analyst<br>
+    <strong>Education:</strong> Master of Commerce (Extension) in Business Analytics, UNSW Sydney, Australia<br>
+    <strong>Dataset Deliverable:</strong> `walmart_advanced_dashboard_ready.csv` & Multi-Page Executive Workbook
+</div>
+
+<h2>1. Executive Summary & Problem Statement</h2>
+<p>Retail enterprises face persistent challenges in supply chain optimization, inventory holding costs, and demand forecasting accuracy. This report delivers an advanced multi-tier analytical framework designed by <strong>Arshi Verma</strong> to segment retail outlets, evaluate macroeconomic pressures, and project future inventory demands across regional locations.</p>
+
+<h2>2. Advanced Feature Segmentation & Store Tiering</h2>
+<p>To transition from descriptive metrics to prescriptive analytics, the data architecture was enhanced with engineered features:</p>
+<ul>
+    <li><strong>Store Volume Tiering:</strong> Categorized stores into High-Volume Flagships (Tier 1), Balanced Outlets (Tier 2), and Low-Volume Units (Tier 3) based on historical revenue distributions.</li>
+    <li><strong>Macroeconomic Integration:</strong> Evaluated external market indicators including Consumer Price Index (CPI), local temperature variance, fuel pricing, and unemployment rates.</li>
+</ul>
+
+<div class="chart-container">
+    <img src="store_type_performance.png" class="chart-img">
+    <img src="holiday_impact.png" class="chart-img">
+</div>
+
+<h2>3. Analytical Findings & Future Insights</h2>
+<ul>
+    <li><strong>Store Format Dominance:</strong> Store Type A outlets exhibit an average weekly sales velocity of over $20,000, significantly outperforming Type B (~$12,237) and Type C (~$9,519) formats.</li>
+    <li><strong>Holiday Uplift Dynamics:</strong> Holiday trading weeks generate an average weekly revenue spike exceeding $17,035 compared to standard non-holiday baseline periods ($15,901).</li>
+    <li><strong>Future Predictive Insights:</strong> Incorporating predictive machine learning regression models (e.g., XGBoost and Random Forest) into future iterations will enable automated stockout prevention 4 to 6 weeks in advance of peak holiday seasons.</li>
+</ul>
+
+<h2>4. Strategic Business Recommendations</h2>
+<ul>
+    <li><strong>Targeted Inventory Deployment:</strong> Direct automated replenishment systems toward Tier 1 flagship locations to safeguard high-margin revenue streams during holiday surges.</li>
+    <li><strong>Dashboard Integration:</strong> Load `walmart_advanced_dashboard_ready.csv` into Tableau or Power BI to visualize multi-tier store performance interactively.</li>
+</ul>
+
+<div class="footer">
+    Authored by Arshi Verma &bull; Master of Commerce (Extension) in Business Analytics &bull; UNSW Sydney, Australia
+</div>
+
+</body>
+</html>
